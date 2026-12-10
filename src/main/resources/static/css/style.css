@@ -1,0 +1,84 @@
+
+body {
+    margin: 0;
+    padding: 30px;
+    background: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #1e293b;
+}
+
+.robot {
+    font-size: 100px;
+    margin: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    background: #2563eb;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+#stopBtn {
+    background: #dc2626;
+}
+
+.conversation {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.message {
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.user {
+    background: #dbeafe;
+}
+
+.assistant {
+    background: #dcfce7;
+}
+
+.audio-player {
+    margin-top: 30px;
+}
+
+audio {
+    width: 100%;
+}
+
+#status {
+    color: #2563eb;
+}

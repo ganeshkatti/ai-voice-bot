@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Ganesh AI Voice Assistant</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Voice Assistant</h1>
+
+    <p>Speak naturally with your personal AI assistant</p>
+
+    <h3 id="status">Ready to start</h3>
+
+    <div class="robot">🤖</div>
+
+    <div class="buttons">
+
+        <button id="startBtn" onclick="startRecording()">
+            🎤 Start Recording
+        </button>
+
+        <button id="stopBtn"
+                onclick="stopRecording()"
+                disabled>
+            ⏹ Stop Recording
+        </button>
+
+    </div>
+
+    <div class="conversation">
+
+        <h2>Conversation</h2>
+
+        <div id="userMessage"></div>
+
+        <div id="aiMessage"></div>
+
+    </div>
+
+    <div class="audio-player">
+
+        <h3>AI Voice Response</h3>
+
+        <audio id="aiAudio" controls></audio>
+
+    </div>
+
+</div>
+
+<script src="/js/voice.js"></script>
+
+</body>
+</html>
